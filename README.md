@@ -6,18 +6,24 @@ I work in retail operations at Panda Egypt: commercial reporting for 6 divisions
 
 ## What I've built
 
-### [Aswak Al-Waha: retail sales dashboard](https://github.com/ahmedshaikhelarab/aswak-al-waha-dashboard)
+### Aswak Al-Waha: retail sales dashboard
+https://github.com/ahmedshaikhelarab/aswak-al-waha-dashboard
+
 A 6-sheet Excel workbook on 365 days of synthetic sales for a 7-branch supermarket chain: the cleaning steps, the clean table, KPI cards, branch ranking and product rankings on one printable page. 98.0M EGP of sales at a 20.8% margin, from 109,402 clean rows out of 110,936 raw ones.
 
-### [One-click dashboard macro for Excel](https://github.com/ahmedshaikhelarab/excel-auto-dashboard-macro)
+### One-click dashboard macro for Excel
+https://github.com/ahmedshaikhelarab/excel-auto-dashboard-macro
+
 A VBA tool: paste raw sales data, press one button, and it cleans the table and builds the KPI summary, the monthly trend and the branch and product charts. The code is explained routine by routine so it can be edited.
 
-### [UK rail ticket sales in Power BI](https://github.com/ahmedshaikhelarab/Power-Bi-Dashboards)
+### UK rail ticket sales in Power BI
+https://github.com/ahmedshaikhelarab/Power-Bi-Dashboards
+
 An 8-page Power BI report on UK rail ticket sales: trips by station, ticket class and type, revenue over time, refunds, delays and cancellations, with maps for stations and delayed routes.
 
 ## Tools
 Excel (Power Query, VBA, formulas) · Power BI (DAX, data model) · SQL (learning now) · Python · statistics
 
 ## Contact
-- [LinkedIn](https://www.linkedin.com/in/ahmed-shaikh-elarab-data-analyst)
-- Cairo, Egypt
+LinkedIn: https://www.linkedin.com/in/ahmed-shaikh-elarab-data-analyst
+Cairo, Egypt
